@@ -93,6 +93,18 @@
         a:hover {
             text-decoration: underline;
         }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
     </style>
 </head>
 <body>
@@ -118,8 +130,10 @@
 
         <div class="contact-info">
             <h3>Contact Information</h3>
-            <p>Email: <a href="mailto:kwasikoranteng602@gmail.com">kwasikoranteng602@gmail.com</a></p>
-            <p>Contact: 0247087068</p>
+            <p>
+                Email: kwasikoranteng602<span aria-hidden="true"> [at] </span><span class="sr-only">@</span>gmail<span aria-hidden="true"> [dot] </span><span class="sr-only">.</span>com
+            </p>
+            <p>Contact: 024&nbsp;708&nbsp;7068</p>
         </div>
     </div>
 </body>
